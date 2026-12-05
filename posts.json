@@ -12946,6 +12946,55 @@
     ],
     "bg_ae": [
       {
+        "id": 157051,
+        "text": "⚪️\nآکسیوس: ونس باز رفته سراغ قطر و امارات تا با ایران حرف بزنن\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-05T09:50:14+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157051_0_ebec5699.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157051"
+      },
+      {
+        "id": 157050,
+        "text": "⚪️\nپروفسور خوش چشم تحلیلگر برتر خاورمیانه و جهان : ایران در هفته آینده شکستن محاصره را آغاز خواهد کرد\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-05T09:30:34+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157050_0_ebec5699.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_157050_1_9678d79c.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157050"
+      },
+      {
+        "id": 157049,
+        "text": "🇺🇸\nترامپ : به جون مادرم هیچ ارتباطی با اپستین ندارم\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-05T09:10:18+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157049_0_ebec5699.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157049"
+      },
+      {
         "id": 157048,
         "text": "⚪️\nیکی از شیعیان عراق در نماز جمعه امروز در بغداد:در موضوع داعش جمهوری اسلامی منتی بر ما ندارد. این شهدای عراق بودند که عراق را نجات دادند. اتفاقا ماییم که بر ج.ا منت داریم چون اگر شهدای عراقی نبودند داعش قم را هم فتح می کرد. از الزیدی هم متشکریم\n‼️\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-05T08:50:14+00:00",
@@ -14645,51 +14694,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/156921"
-      },
-      {
-        "id": 156917,
-        "text": "❗️\n🇮🇱\nشبکه ۱۴ اسرائیل به نقل از یک مقام ارشد امنیتی: حمله به ایران باید هرچه زودتر انجام بشه؛ چراکه با گذشت هر روز خطر برای شهروندان اسرائیل افزایش پیدا می‌کنه.\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-03T06:30:02+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_156917_0_3b7e3b0b.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/156917"
-      },
-      {
-        "id": 156916,
-        "text": "🔹\nدر 24 ساعت گذشته بیش از 12 هواپیمای ترابری نظامی سنگین آمریکایی از آلمان وارد اردن، امارات و اسرائیل شدن‌.\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-03T06:26:45+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_156916_0_3b7e3b0b.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/156916"
-      },
-      {
-        "id": 156915,
-        "text": "🇮🇷\nپزشکیان:\nپول نداریم خب، بگم داریم؟ دروغ بگم؟\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-03T06:01:53+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_156915_0_3b7e3b0b.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/156915"
       }
     ],
     "maznet": [
@@ -16227,23 +16231,23 @@
       }
     ]
   },
-  "last_update": "2026-12-05T08:56:54.641224+00:00",
+  "last_update": "2026-12-05T09:56:28.728432+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 738,
-    "total_files": 738,
+    "total_media": 739,
+    "total_files": 739,
     "total_links": 277,
     "files_by_type": {
       "image": 704,
-      "video": 26,
+      "video": 27,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 738,
-    "existing_media_files": 737,
-    "total_size_mb": 298.3,
-    "last_calculation": "2026-12-05T08:56:54.647967+00:00"
+    "referenced_files": 739,
+    "existing_media_files": 738,
+    "total_size_mb": 301.5,
+    "last_calculation": "2026-12-05T09:56:28.735195+00:00"
   }
 }
