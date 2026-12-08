@@ -12946,6 +12946,44 @@
     ],
     "bg_ae": [
       {
+        "id": 157254,
+        "text": "⚪️\nمصطفی آشوروف مبارز تاجیکی که در رشته ورزشی MMA قهرمان جهان شد، پیروزی خودشو بدین شکل با ایرانیا تقسیم کرد اما عده ی زیادی از ایرانیا تو اینستاگرام بهش فحاشی کردن.\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-08T17:50:22+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157254_0_beca79f0.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157254_1_73c05069.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157254"
+      },
+      {
+        "id": 157253,
+        "text": "🇮🇱\n🚨\n| نتانیاهو:\n🟠\nمن همچنان در قدرت هستم، فراموش نکنید\n‼️\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-08T17:30:55+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157253_0_beca79f0.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157253_1_df5c0cc9.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157253"
+      },
+      {
         "id": 157252,
         "text": "🚨\n🇮🇱\nرسانه های عبری: مسلم نوروزی ،جانشین معاون نیروهای رزمی دریایی سپاه تو جنوب ایران ترور شد.\n💢\n@Baga_News\n| Король",
         "date": "2026-12-08T17:10:46+00:00",
@@ -14674,36 +14712,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157142"
-      },
-      {
-        "id": 157141,
-        "text": "⭕️\nوزارت نیرو:\nفعلا خاموشی های برنامه ریزی شده همون ۲ ساعته هست. البته هنوز وارد سرمای هوا نشدیم. اگه هوا سردتر بشه ممکنه ساعت خاموشی ها بیشتر بشه.‌ البته امیدواریم اینطوری نشه.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-06T18:50:22+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157141_0_51a64768.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157141"
-      },
-      {
-        "id": 157140,
-        "text": "🇮🇷\n👀\n|\nسخنگوی قوه‌قضائیه: ۱۱ نفر به‌علت توزیع مشروبات الکلی مسموم بازداشت شدند\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-06T18:30:36+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157140_0_51a64768.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157140"
       }
     ],
     "maznet": [
@@ -16241,23 +16249,23 @@
       }
     ]
   },
-  "last_update": "2026-12-08T17:20:09.973068+00:00",
+  "last_update": "2026-12-08T17:51:27.557996+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 737,
-    "total_files": 737,
+    "total_media": 739,
+    "total_files": 739,
     "total_links": 280,
     "files_by_type": {
-      "image": 699,
+      "image": 701,
       "video": 30,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 737,
-    "existing_media_files": 736,
-    "total_size_mb": 297.85,
-    "last_calculation": "2026-12-08T17:20:09.979509+00:00"
+    "referenced_files": 739,
+    "existing_media_files": 738,
+    "total_size_mb": 297.95,
+    "last_calculation": "2026-12-08T17:51:27.566260+00:00"
   }
 }
