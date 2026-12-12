@@ -12946,6 +12946,25 @@
     ],
     "bg_ae": [
       {
+        "id": 157521,
+        "text": "💢\nرستمی، استاندار مازندران:\nنباید فقط گاز مازندران رو قطع کنید، یا همه با هم گاز داریم، یا گاز کل کشور رو قطع کنید همه باهم بی‌گاز بشیم.\n💢\n@Baga_News\n| Noll",
+        "date": "2026-12-12T22:15:05+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157521_0_9faedd08.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_157521_1_329fb2ac.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157521"
+      },
+      {
         "id": 157520,
         "text": "🔴\nکاتس، وزیر دفاع سابق اسرائیل\n🇮🇱\n:\nآیزنکوت نذاشت\nبه ایران حمله کنیم!\nمن و نتانیاهو به آیزنکوت پیشنهاد دادیم در ازای موافقت با حمله به ایران، امتیازهایی بهه می‌دیم تا «تهدید موجودیتی» برطرف بشه.\nآیزنکوت گفت بررسی می‌کنم و از جلسه رفت بیرون، بعدا زنگ زد گفت فعلا واسه تشکیل کابینه عجله دارم.\n💢\n@Baga_News\n| Noll",
         "date": "2026-12-12T21:52:35+00:00",
@@ -14693,25 +14712,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157395"
-      },
-      {
-        "id": 157394,
-        "text": "ایلان زنجانی جواب نداده هنوز\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-10T19:31:19+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157394_0_dd353713.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_157394_1_80c16968.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157394"
       }
     ],
     "maznet": [
@@ -16249,7 +16249,7 @@
       }
     ]
   },
-  "last_update": "2026-12-12T21:53:55.233749+00:00",
+  "last_update": "2026-12-12T22:44:53.937070+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
@@ -16257,15 +16257,15 @@
     "total_files": 739,
     "total_links": 280,
     "files_by_type": {
-      "image": 707,
-      "video": 24,
+      "image": 706,
+      "video": 25,
       "file": 3,
       "audio": 1,
       "document": 4
     },
     "referenced_files": 739,
     "existing_media_files": 738,
-    "total_size_mb": 288.97,
-    "last_calculation": "2026-12-12T21:53:55.242081+00:00"
+    "total_size_mb": 291.61,
+    "last_calculation": "2026-12-12T22:44:53.943811+00:00"
   }
 }
