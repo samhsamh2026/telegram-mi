@@ -12946,6 +12946,56 @@
     ],
     "bg_ae": [
       {
+        "id": 157472,
+        "text": "⚪️\nمراد ویسی: حکومت میخواد محمود احمدی نژاد رو به قدرت برسونه و رئیس جمهور کنه\n‼️\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-12T06:01:31+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157472_0_9faedd08.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157472_1_e27ec013.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157472"
+      },
+      {
+        "id": 157468,
+        "text": "‼️\n🇸🇦\nعربستان امروز از اولین ورزشگاه اختصاصی مسابقات جام جهانی 2034 به نام «آرامکو» رونمایی کردن.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-12T05:30:32+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157468_0_9faedd08.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_157468_1_b78602ce.mp4"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157468_2_2d1e8d9b.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157468_3_7b287878.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157468_4_c0f07cc0.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157468"
+      },
+      {
         "id": 157467,
         "text": "⚪️\nمراد ویسی: به واقع اگر قالیباف نبود جمهوری اسلامی متلاشی شده بود\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-12T05:04:53+00:00",
@@ -14628,40 +14678,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157351"
-      },
-      {
-        "id": 157350,
-        "text": "🔴\nحواشی جلسه مجلس یکم آذرماه: درگیری و عصبانیت کوچک‌زاده نماینده مجلس/رجانیوز\n💢\n@Baga_News | areZo",
-        "date": "2026-12-10T09:18:13+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157350_0_dd353713.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157350"
-      },
-      {
-        "id": 157349,
-        "text": "🔴\nحواشی جلسه مجلس یکم آذرماه: درگیری و عصبانیت کوچک‌زاده نماینده مجلس\n/\nرجانیوز\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-10T09:10:02+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157349_0_dd353713.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157349_1_061d22e8.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157349"
       }
     ],
     "maznet": [
@@ -16199,23 +16215,23 @@
       }
     ]
   },
-  "last_update": "2026-12-12T05:23:45.502795+00:00",
+  "last_update": "2026-12-12T06:05:27.325999+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 731,
-    "total_files": 731,
+    "total_media": 735,
+    "total_files": 735,
     "total_links": 277,
     "files_by_type": {
-      "image": 693,
+      "image": 697,
       "video": 30,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 731,
-    "existing_media_files": 730,
-    "total_size_mb": 308.62,
-    "last_calculation": "2026-12-12T05:23:45.511124+00:00"
+    "referenced_files": 735,
+    "existing_media_files": 734,
+    "total_size_mb": 309.61,
+    "last_calculation": "2026-12-12T06:05:27.332699+00:00"
   }
 }
