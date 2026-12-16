@@ -12946,6 +12946,59 @@
     ],
     "bg_ae": [
       {
+        "id": 157761,
+        "text": "تصویری از\nنوید محمدزاده در نقش شاه اسماعیل دوم\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-16T17:50:20+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157761_0_4f8ef92c.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157761_1_bc7aac63.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157761"
+      },
+      {
+        "id": 157760,
+        "text": "🇮🇷\n👀\n| پزشکیان: باید با آمریکا صلح کنیم.\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-16T17:30:55+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157760_0_4f8ef92c.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157760"
+      },
+      {
+        "id": 157759,
+        "text": "‏\n🇵🇱\n👀\n|\nوزیر خارجه لهستان: گرمای شدید تابستان گذشته در شهرهای اروپا جان ۵۰ هزار نفر را گرفت.\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-16T17:10:21+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157759_0_4f8ef92c.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_157759_1_3e08d740.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157759"
+      },
+      {
         "id": 157758,
         "text": "🇮🇷\n👀\n|\nکارشناس صداوسیما: حسین آقایاری، تریدر (معامله‌گر) نفتی از مهر تا اسفند ۱۴۰۴ حدود ۹۰ میلیون بشکه نفت به ارزش ۴ میلیارد دلار فروخته و حتی یک سنتش هم به حکومت برنگردونده!\n💢\n@Baga_News\n| Король",
         "date": "2026-12-16T16:50:22+00:00",
@@ -14637,51 +14690,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157643"
-      },
-      {
-        "id": 157642,
-        "text": "😐\nادعای فوق عجیب محسن رضایی: به‌جای فروش نفت خام، فرآورده‌های نفتی را با ۵۰ درصد ارزش بیشتر صادر می‌کنیم!\n💢\n@Baga_News\n| Noll",
-        "date": "2026-12-14T22:04:34+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157642_0_870d4ce0.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157642"
-      },
-      {
-        "id": 157641,
-        "text": "❗️\nاستانداری تهران: با تداوم کمبود انرژی احتمالا مدارس تا بهمن‌ها تعطیل بشه\n💢\n@Baga_News\n| Noll",
-        "date": "2026-12-14T21:56:01+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157641_0_870d4ce0.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157641"
-      },
-      {
-        "id": 157639,
-        "text": "🇮🇷\n👀\n|\nپزشکیان:\n🟠\nنباید گاز حوزه‌علمیه را قطع کنیم زیرا مصرف گاز ان‌ها پایین است\n‼️\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-14T20:10:27+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157639_0_870d4ce0.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157639"
       }
     ],
     "maznet": [
@@ -16219,23 +16227,23 @@
       }
     ]
   },
-  "last_update": "2026-12-16T16:56:57.342994+00:00",
+  "last_update": "2026-12-16T17:54:37.887462+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 733,
-    "total_files": 733,
+    "total_media": 735,
+    "total_files": 735,
     "total_links": 279,
     "files_by_type": {
-      "image": 708,
-      "video": 17,
+      "image": 709,
+      "video": 18,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 733,
-    "existing_media_files": 732,
-    "total_size_mb": 241.67,
-    "last_calculation": "2026-12-16T16:56:57.347546+00:00"
+    "referenced_files": 735,
+    "existing_media_files": 734,
+    "total_size_mb": 242.59,
+    "last_calculation": "2026-12-16T17:54:37.894184+00:00"
   }
 }
