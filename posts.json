@@ -12946,6 +12946,40 @@
     ],
     "bg_ae": [
       {
+        "id": 157728,
+        "text": "⭕️\nبا سه میلیون تومان افزایش حقوق میتونید اینا رو بخرید.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-16T06:33:08+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157728_0_4f8ef92c.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157728_1_72b978d3.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157728"
+      },
+      {
+        "id": 157727,
+        "text": "🇺🇸\n👀\n| ترامپ:\nبا آیزنکوت خیلی خوب کنار خواهیم آمد.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-16T06:03:12+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157727_0_4f8ef92c.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157727"
+      },
+      {
         "id": 157726,
         "text": "⭕️\nعلی الزیدی، نخست‌وزیر عراق، دستور انحلال تمامی تیپ‌های تحت کنترل کتائب حزب‌الله در حشدالشعبی عراق رو صادر کرد!\nبه پرسنل اون‌ها ۷۲ ساعت مهلت داده تا سلاح‌های خودشونو زمین بذارن و در دیگر جناح‌های حشدالشعبی عراق ادغام بشن، در غیر این صورت از سوی عراق قانون‌شکن شناخته می‌شن.\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-16T05:30:38+00:00",
@@ -14620,44 +14654,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157582"
-      },
-      {
-        "id": 157581,
-        "text": "⏺\nیه شهروند ایرانی خطاب به ترامپ و نتانیاهو:\nشما میخواستین مارو بکشین ولی ما از گرسنگی میمیریم اینجا از سرما میمیریم\nنیازی نکرده شما مارو بکشین مسئولین ما خودشون قاتلن\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-14T04:30:27+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157581_0_ad1c87cc.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157581_1_ae8cf401.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157581"
-      },
-      {
-        "id": 157580,
-        "text": "⏺\nدیشب تو میدان انقلاب تهران جانفدا ها بدون اینکه خندشون بگیره این شعارو دادن:\nجواب ما به امریکا رزمیه\nقطر و امارات که دست گرمیه\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-14T04:03:24+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157580_0_ad1c87cc.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157580_1_0fa8a1d3.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157580"
       }
     ],
     "maznet": [
@@ -16195,23 +16191,23 @@
       }
     ]
   },
-  "last_update": "2026-12-16T05:41:51.295290+00:00",
+  "last_update": "2026-12-16T06:50:14.484245+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 727,
-    "total_files": 727,
+    "total_media": 726,
+    "total_files": 726,
     "total_links": 279,
     "files_by_type": {
-      "image": 700,
-      "video": 19,
+      "image": 701,
+      "video": 17,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 727,
-    "existing_media_files": 726,
-    "total_size_mb": 259.85,
-    "last_calculation": "2026-12-16T05:41:51.300887+00:00"
+    "referenced_files": 726,
+    "existing_media_files": 725,
+    "total_size_mb": 246.28,
+    "last_calculation": "2026-12-16T06:50:14.489358+00:00"
   }
 }
