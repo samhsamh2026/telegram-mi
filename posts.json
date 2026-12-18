@@ -12946,6 +12946,21 @@
     ],
     "bg_ae": [
       {
+        "id": 157829,
+        "text": "🔻\nپزشکیان: ما در وقایع ۱۸ و ۱۹ دی مرتکب اشتباه‌ها و غافلگیری‌هایی شدیم، اما همه تقصیرها متوجه ما نبود\nرئیس‌جمهور آمریکا شخصاً و به‌صراحت اعتراف کرد که گروهی آشوبگر را هدایت و تجهیز کرده است و متأسفانه تعدادی از افراد بی‌گناه نیز در میان این افراد قرار گرفتند\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-18T04:09:01+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157829_0_52afa56a.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157829"
+      },
+      {
         "id": 157828,
         "text": "🔴\nفوووووری؛ با دستور مستقیم رئیس جمهور امتحانات کلیه مدارس و دانشگاه ها به صورت مجازی برگزار خواهد شد!\nلحظاتی پیش با دستور\nدکتر عسگری\nدبیر کمیته انرژی کشور و تأکید\nرئیس جمهور\n،\nبرگزاری امتحانات به صورت آنلاین\nدر دستور کار شورای آموزش و پرورش قرار گرفت.\n💢\n@Baga_News\n| Noll",
         "date": "2026-12-18T00:34:19+00:00",
@@ -14709,25 +14724,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157719"
-      },
-      {
-        "id": 157718,
-        "text": "👀\nویدئو جدید و کامل تر از حمله هوابرد بالگرد های آمریکایی به ونزوئلا در شب دستگیری مادورو که امروز منتشر شده\n💢\n@Baga_News\n| Noll",
-        "date": "2026-12-15T22:00:52+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157718_0_4f8ef92c.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157718_1_183be70f.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157718"
       }
     ],
     "maznet": [
@@ -16265,23 +16261,23 @@
       }
     ]
   },
-  "last_update": "2026-12-18T01:45:38.099794+00:00",
+  "last_update": "2026-12-18T04:24:59.625063+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 743,
-    "total_files": 743,
+    "total_media": 742,
+    "total_files": 742,
     "total_links": 280,
     "files_by_type": {
       "image": 715,
-      "video": 20,
+      "video": 19,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 743,
-    "existing_media_files": 742,
-    "total_size_mb": 254.95,
-    "last_calculation": "2026-12-18T01:45:38.108140+00:00"
+    "referenced_files": 742,
+    "existing_media_files": 741,
+    "total_size_mb": 251.49,
+    "last_calculation": "2026-12-18T04:24:59.631822+00:00"
   }
 }
