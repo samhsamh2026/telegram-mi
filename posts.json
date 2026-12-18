@@ -12946,6 +12946,25 @@
     ],
     "bg_ae": [
       {
+        "id": 157828,
+        "text": "🔴\nفوووووری؛ با دستور مستقیم رئیس جمهور امتحانات کلیه مدارس و دانشگاه ها به صورت مجازی برگزار خواهد شد!\nلحظاتی پیش با دستور\nدکتر عسگری\nدبیر کمیته انرژی کشور و تأکید\nرئیس جمهور\n،\nبرگزاری امتحانات به صورت آنلاین\nدر دستور کار شورای آموزش و پرورش قرار گرفت.\n💢\n@Baga_News\n| Noll",
+        "date": "2026-12-18T00:34:19+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157828_0_52afa56a.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157828_1_8d0c20fc.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157828"
+      },
+      {
         "id": 157827,
         "text": "🇺🇸\n👀\n|\nنیویورک‌تایمز:\nایران ۶۵ تن طلا وارد کرده و تحریم و محاصره رو دور زده.\n💢\n@Baga_News\n| Король",
         "date": "2026-12-17T21:25:55+00:00",
@@ -14709,25 +14728,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157718"
-      },
-      {
-        "id": 157717,
-        "text": "👀\nموقع عکس یادگاری گروه G20 علی اف به زور خودشو آورد تو صف اول:\n💢\n@Baga_News\n| Noll",
-        "date": "2026-12-15T22:00:50+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157717_0_4f8ef92c.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157717_1_b76ab0a7.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157717"
       }
     ],
     "maznet": [
@@ -16265,7 +16265,7 @@
       }
     ]
   },
-  "last_update": "2026-12-17T22:26:52.683636+00:00",
+  "last_update": "2026-12-18T01:45:38.099794+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
@@ -16273,15 +16273,15 @@
     "total_files": 743,
     "total_links": 280,
     "files_by_type": {
-      "image": 714,
-      "video": 21,
+      "image": 715,
+      "video": 20,
       "file": 3,
       "audio": 1,
       "document": 4
     },
     "referenced_files": 743,
     "existing_media_files": 742,
-    "total_size_mb": 259.26,
-    "last_calculation": "2026-12-17T22:26:52.692591+00:00"
+    "total_size_mb": 254.95,
+    "last_calculation": "2026-12-18T01:45:38.108140+00:00"
   }
 }
