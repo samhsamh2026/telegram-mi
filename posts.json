@@ -12946,6 +12946,21 @@
     ],
     "bg_ae": [
       {
+        "id": 157872,
+        "text": "🔴\nآلمان: ایران تجارت جهانو گروگان گرفته، باید برگرده به مذاکره و توافق کنیم.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-19T04:04:53+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157872_0_534da650.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157872"
+      },
+      {
         "id": 157871,
         "text": "کی فکرشو میکرد تو سالی که ماشین پرنده اختراع شده، بخاری نفتی بشه پر فروش ترین محصول ایران.\n💢\n@Baga_News\n| Король",
         "date": "2026-12-18T18:31:41+00:00",
@@ -14711,25 +14726,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157762"
-      },
-      {
-        "id": 157761,
-        "text": "تصویری از\nنوید محمدزاده در نقش شاه اسماعیل دوم\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-16T17:50:20+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157761_0_4f8ef92c.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_157761_1_bc7aac63.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157761"
       }
     ],
     "maznet": [
@@ -16267,23 +16263,23 @@
       }
     ]
   },
-  "last_update": "2026-12-19T02:36:57.110786+00:00",
+  "last_update": "2026-12-19T04:20:35.626111+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 745,
-    "total_files": 745,
+    "total_media": 744,
+    "total_files": 744,
     "total_links": 279,
     "files_by_type": {
-      "image": 713,
+      "image": 712,
       "video": 24,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 745,
-    "existing_media_files": 744,
-    "total_size_mb": 288.96,
-    "last_calculation": "2026-12-19T02:36:57.115207+00:00"
+    "referenced_files": 744,
+    "existing_media_files": 743,
+    "total_size_mb": 288.87,
+    "last_calculation": "2026-12-19T04:20:35.632982+00:00"
   }
 }
