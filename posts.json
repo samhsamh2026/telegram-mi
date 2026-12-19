@@ -12946,6 +12946,25 @@
     ],
     "bg_ae": [
       {
+        "id": 157915,
+        "text": "⭕️\nاوباما\n:\nترامپ مثل سگ میمونه\nاگه جلویش بایستی، واق نمی‌کنه، اما اگه بفهمه ازش می‌ترسی، بیشتر واق می‌کنه.\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-19T20:30:42+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157915_0_534da650.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_157915_1_5a29544a.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157915"
+      },
+      {
         "id": 157914,
         "text": "‏\n🇺🇸\n👀\n|\nافسر ۲۴ساله نیروی هوایی ارتش آمریکا پس از بازگشت به خانه از جنگ ایران، خودکشی کرد\nاو برای پدرش نوشته است: ما از هیچ چیز دفاع نمی‌کنیم... ما در حال کشتن بچه‌ها هستیم.\nو از حضور در این جنگ ابراز احساس شرم کرد.\nاو چند هفته پس از پایان ماموریتش در آریزونا خودکشی کرد.\n💢\n@Baga_News\n| Король",
         "date": "2026-12-19T18:32:50+00:00",
@@ -14731,21 +14750,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157810"
-      },
-      {
-        "id": 157809,
-        "text": "ایلان ماسک هشدار داده بود تا چند وقت دیگه ai خیلی خطرناک تر از چیزی که فکر کنید میشه!\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-17T14:10:17+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157809_0_c3dbc4f5.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157809"
       }
     ],
     "maznet": [
@@ -16283,23 +16287,23 @@
       }
     ]
   },
-  "last_update": "2026-12-19T19:05:05.421040+00:00",
+  "last_update": "2026-12-19T21:00:35.040079+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 749,
-    "total_files": 749,
+    "total_media": 750,
+    "total_files": 750,
     "total_links": 279,
     "files_by_type": {
-      "image": 718,
+      "image": 719,
       "video": 23,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 749,
-    "existing_media_files": 748,
-    "total_size_mb": 287.56,
-    "last_calculation": "2026-12-19T19:05:05.427805+00:00"
+    "referenced_files": 750,
+    "existing_media_files": 749,
+    "total_size_mb": 287.59,
+    "last_calculation": "2026-12-19T21:00:35.048585+00:00"
   }
 }
