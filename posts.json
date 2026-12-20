@@ -12946,6 +12946,36 @@
     ],
     "bg_ae": [
       {
+        "id": 157922,
+        "text": "⏺\nصداوسیما: چون مردم به دریای خزر عادت کردن ما هم دیگه گفتیم روی نقشه هامون همون خزر باشه و کاسپین رو حذف کردیم.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-20T05:45:12+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157922_0_ee84d95c.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157922"
+      },
+      {
+        "id": 157921,
+        "text": "💢\nزینی‌وند، سخنگوی وزارت کشور : با توجه به نزدیک شدن به سالگرد حوادث دی‌ماه، تو شهرهای مختلف ایست‌بازرسی‌ها رو دوباره افزایش دادیم.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-20T05:36:03+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157921_0_ee84d95c.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157921"
+      },
+      {
         "id": 157920,
         "text": "⭕️\nزن‌سابق امین حیایی:\nامین حیایی برخلاف فامیلیش خیلی بی‌حیا بود\nوقتی من حامله بودم زن‌بازی میکرد\n😕\n💢\n@Baga_News\n| Король",
         "date": "2026-12-20T00:26:09+00:00",
@@ -14700,44 +14730,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157819"
-      },
-      {
-        "id": 157818,
-        "text": "⚪️\nانتشار ویدیویی از رفتار رونالدو با یک مأمور جوان ورزشگاه در عربستان، با موجی از انتقادها در شبکه‌های اجتماعی روبه‌رو شده است.\nدر ویدیوی منتشرشده، رونالدو پس از دست دادن با مأمور ورزشگاه، هنگام صحبت با همراهانش با اشاره به قد و اندام او عباراتی به معنای «کوتاه و چاق» به کار می‌برد و همراه با مربی می‌خندد.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-17T16:10:23+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157818_0_c3dbc4f5.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157818_1_6b9fdea0.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157818"
-      },
-      {
-        "id": 157817,
-        "text": "🇮🇷\n👀\n| پزشکیان:\nکشورهایی که قدمت آنها به ۳۰۰ یا ۴۰۰ سال هم نمی‌رسد، در برابر ایران با تمدنی چندهزارساله قلدری می‌کنند.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-17T15:50:18+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157817_0_c3dbc4f5.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_157817_1_f79d4d5c.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157817"
       }
     ],
     "maznet": [
@@ -16275,23 +16267,23 @@
       }
     ]
   },
-  "last_update": "2026-12-20T04:01:33.774452+00:00",
+  "last_update": "2026-12-20T07:01:07.538977+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 747,
-    "total_files": 747,
+    "total_media": 745,
+    "total_files": 745,
     "total_links": 279,
     "files_by_type": {
-      "image": 717,
-      "video": 22,
+      "image": 716,
+      "video": 21,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 747,
-    "existing_media_files": 746,
-    "total_size_mb": 282.24,
-    "last_calculation": "2026-12-20T04:01:33.783078+00:00"
+    "referenced_files": 745,
+    "existing_media_files": 744,
+    "total_size_mb": 275.41,
+    "last_calculation": "2026-12-20T07:01:07.545418+00:00"
   }
 }
