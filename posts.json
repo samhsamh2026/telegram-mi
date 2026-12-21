@@ -12946,6 +12946,40 @@
     ],
     "bg_ae": [
       {
+        "id": 157981,
+        "text": "❗️\nسنای آمریکا نامزد ترامپ برای کمیسیون تجارت فدرال را رد کرد\nنامزدی کریستوفر موفاریج با ۵۱ رأی در برابر ۴۷ رأی رد شد.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-21T07:33:59+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157981_0_9884c12c.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157981"
+      },
+      {
+        "id": 157980,
+        "text": "🔹\nبسیج یه پویش گذاشته گفتن شماره کارت میدیم مردم نذر کنن،پول بزنن و کپسول بخریم بدیم جاهایی که گاز قطع میشه\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-21T07:10:16+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_157980_0_9884c12c.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_157980_1_a4ad7b7d.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/157980"
+      },
+      {
         "id": 157979,
         "text": "📌\nسیاووش اردلان (خبرنگار بی‌بی‌سی) :  از مزاحمین خلق حمایت کرد .\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-21T06:50:09+00:00",
@@ -14678,44 +14712,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157875"
-      },
-      {
-        "id": 157874,
-        "text": "‏\n❗️\nبروجردی، عضو کمیسیون امنیت ملی: با بمب اتم هم به کوه کلنگ حمله کنند اتفاقی نمی‌افتد!\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-19T05:02:01+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157874_0_534da650.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157874_1_41a98e44.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157874"
-      },
-      {
-        "id": 157873,
-        "text": "🔺\nامام جمعه تبریز:\nهر کسی در اغتشاشات شرکت کند، از نظر ما جزو اراذل و اوباش محسوب میشود؛ اجازه تحرک به اغتشاشگران نمیدهیم!\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-19T04:32:51+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157873_0_534da650.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_157873_1_ef9a87a2.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157873"
       }
     ],
     "maznet": [
@@ -16253,23 +16249,23 @@
       }
     ]
   },
-  "last_update": "2026-12-21T07:05:45.012379+00:00",
+  "last_update": "2026-12-21T08:01:45.066717+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 743,
-    "total_files": 743,
+    "total_media": 742,
+    "total_files": 742,
     "total_links": 278,
     "files_by_type": {
-      "image": 706,
+      "image": 705,
       "video": 29,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 743,
-    "existing_media_files": 742,
-    "total_size_mb": 298.28,
-    "last_calculation": "2026-12-21T07:05:45.021058+00:00"
+    "referenced_files": 742,
+    "existing_media_files": 741,
+    "total_size_mb": 297.64,
+    "last_calculation": "2026-12-21T08:01:45.073989+00:00"
   }
 }
