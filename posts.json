@@ -12946,6 +12946,44 @@
     ],
     "bg_ae": [
       {
+        "id": 158065,
+        "text": "🟠\n👀\n|\nاین دختره یه ویدیو منتشر کرده بود که توش به کسایی که تو تجمعات بودن فحش میداد؛ چند روز بعدش مجبورش کردن معذرت خواهی کنه\n😕\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-22T14:10:18+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158065_0_7b589726.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158065_1_41d3aca5.mp4"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158065_2_58a4d7b7.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158065"
+      },
+      {
+        "id": 158064,
+        "text": "🇺🇸\n👀\n|\nترامپ:\nایران حق ساخت بمب اتم را نخواهد داشت\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-22T13:50:16+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158064_0_7b589726.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158064"
+      },
+      {
         "id": 158063,
         "text": "⏺\nرئیس هیئت مدیره سندیکای برق:\nبرنامه ریزی کردیم تابستون سال بعد برق رو فقط بعداز ظهر و عصر قطع کنیم!\n💢\n@Baga_News\n| Король",
         "date": "2026-12-22T13:31:58+00:00",
@@ -14630,40 +14668,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157959"
-      },
-      {
-        "id": 157958,
-        "text": "⏺\nیکی از بلاگرای ایرانی رفته برا شب یلدا کلی اجیل و میوه گرفته و اونو بین ۲۰نفر از بچه های کار و اونایی که بی سر پناهن پخش کرده\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-20T15:34:34+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157958_0_ee84d95c.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157958"
-      },
-      {
-        "id": 157957,
-        "text": "⏺\nیکی ویدیوی پوتین رو داده به هوش مصنوعی گفته ببین چی داره یادداشت میکنه. هوش مصنوعیم گفته داشته خط خطی میکرده.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-20T15:10:14+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157957_0_ee84d95c.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157957_1_27954223.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157957"
       }
     ],
     "maznet": [
@@ -16201,23 +16205,23 @@
       }
     ]
   },
-  "last_update": "2026-12-22T13:41:52.629849+00:00",
+  "last_update": "2026-12-22T14:33:14.553030+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 730,
-    "total_files": 730,
+    "total_media": 731,
+    "total_files": 731,
     "total_links": 278,
     "files_by_type": {
       "image": 696,
-      "video": 26,
+      "video": 27,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 730,
-    "existing_media_files": 729,
-    "total_size_mb": 245.54,
-    "last_calculation": "2026-12-22T13:41:52.635404+00:00"
+    "referenced_files": 731,
+    "existing_media_files": 730,
+    "total_size_mb": 254.41,
+    "last_calculation": "2026-12-22T14:33:14.558919+00:00"
   }
 }
