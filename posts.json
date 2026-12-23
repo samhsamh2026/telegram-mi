@@ -12946,6 +12946,44 @@
     ],
     "bg_ae": [
       {
+        "id": 158096,
+        "text": "🔻\nیادی از روزی که رئیسی این فال رو گرفت:\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-23T05:02:49+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158096_0_69e24f80.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158096_1_37e4a013.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158096"
+      },
+      {
+        "id": 158095,
+        "text": "🔹\n📰\nصدا و سیما: ۷۰ درصد شرکت کنندگان در تجمعات شبانه جوانان هستند\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-23T04:43:49+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158095_0_69e24f80.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158095_1_0b346ecd.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158095"
+      },
+      {
         "id": 158094,
         "text": "جدیدا موجی راه افتاده تو چنلای مختلف که بعضی ممبرا ری‌اکشن فیک میزنن زیر پستا\n💢\n@Baga_News\n|\nArT",
         "date": "2026-12-22T20:49:55+00:00",
@@ -14626,44 +14664,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/157981"
-      },
-      {
-        "id": 157980,
-        "text": "🔹\nبسیج یه پویش گذاشته گفتن شماره کارت میدیم مردم نذر کنن،پول بزنن و کپسول بخریم بدیم جاهایی که گاز قطع میشه\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-21T07:10:16+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157980_0_9884c12c.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_157980_1_a4ad7b7d.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157980"
-      },
-      {
-        "id": 157979,
-        "text": "📌\nسیاووش اردلان (خبرنگار بی‌بی‌سی) :  از مزاحمین خلق حمایت کرد .\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-21T06:50:09+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_157979_0_9884c12c.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_157979_1_bc472db2.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/157979"
       }
     ],
     "maznet": [
@@ -16201,7 +16201,7 @@
       }
     ]
   },
-  "last_update": "2026-12-23T01:14:38.220814+00:00",
+  "last_update": "2026-12-23T05:14:51.170196+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
@@ -16217,7 +16217,7 @@
     },
     "referenced_files": 730,
     "existing_media_files": 729,
-    "total_size_mb": 256.29,
-    "last_calculation": "2026-12-23T01:14:38.229012+00:00"
+    "total_size_mb": 254.39,
+    "last_calculation": "2026-12-23T05:14:51.178686+00:00"
   }
 }
