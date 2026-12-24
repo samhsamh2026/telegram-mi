@@ -12946,6 +12946,44 @@
     ],
     "bg_ae": [
       {
+        "id": 158149,
+        "text": "❗️\n💢\nمعاون وزیر ارتباطات : بزودی مشکل گیمرهارو حل میکنیم.\n+پ.ن : خودتونو برای قطعی سراسری اینترنت آماده کنید.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-24T08:33:18+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158149_0_a8e6dba6.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158149_1_f0dfcfab.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158149"
+      },
+      {
+        "id": 158148,
+        "text": "🔹\nتوی ترب یه ربات انسان نما موجود شده قیمتش 25میلیارد و 800 میلیون تومنه\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-24T08:03:05+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158148_0_a8e6dba6.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158148_1_dbfac7c2.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158148"
+      },
+      {
         "id": 158147,
         "text": "🔹\nفیلم وایرال شده از فاطمه سپهری زندانی سیاسی:\nمردم ما نفرین شده اند؛ چون در زمان شاه خیلی بی‌لطفی کردند\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-24T07:31:08+00:00",
@@ -14696,40 +14734,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158037"
-      },
-      {
-        "id": 158036,
-        "text": "🍉\n🍉\n🍉\n🍉\n🍉\n🍉\nیلدا، شبِ کنار هم بودن و گرم شدن دل‌هاست؛\nاما امسال، جای بعضی‌ها در این دورهمی خالی‌ست ...\n🩸\nبه یاد آن‌هایی که نبودنشان، حتی بلندترین شب سال را هم تاریک‌تر می‌کند.\nیادشان در دل‌هایمان زنده است و جای خالی‌شان فراموش نخواهد شد.\nامیدواریم روزی برسد که هیچ مادری چشم‌انتظار نباشد و هیچ صندلی‌ای به خاطر نبود عزیزی خالی نماند.\n🍉\n| یلدا مبارک؛ به امید روزهای روشن‌تر.\n🕯\n💢\n@Baga_News",
-        "date": "2026-12-21T19:52:27+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158036_0_9884c12c.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_158036_1_5c963b5f.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158036"
-      },
-      {
-        "id": 158034,
-        "text": "🇮🇷\n👀\n| همتی خطاب به بسنت:\nپاییز تمام شد، اقتصاد ایران فرو نپاشید!\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-21T18:50:25+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158034_0_9884c12c.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158034"
       }
     ],
     "maznet": [
@@ -16267,23 +16271,23 @@
       }
     ]
   },
-  "last_update": "2026-12-24T08:00:32.511791+00:00",
+  "last_update": "2026-12-24T08:50:49.946449+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 748,
-    "total_files": 748,
+    "total_media": 749,
+    "total_files": 749,
     "total_links": 277,
     "files_by_type": {
-      "image": 709,
+      "image": 710,
       "video": 31,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 748,
-    "existing_media_files": 747,
-    "total_size_mb": 282.77,
-    "last_calculation": "2026-12-24T08:00:32.520273+00:00"
+    "referenced_files": 749,
+    "existing_media_files": 748,
+    "total_size_mb": 282.69,
+    "last_calculation": "2026-12-24T08:50:49.952035+00:00"
   }
 }
