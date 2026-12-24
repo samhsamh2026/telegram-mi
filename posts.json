@@ -12946,6 +12946,44 @@
     ],
     "bg_ae": [
       {
+        "id": 158141,
+        "text": "🔹\nدیشب مجتبی خامنه ای، رهبر ج ا به تجمع کننده های شبانه ی پارچه با دست خط خودش با آرزوی فرج امام زمان هدیه داد.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-24T05:12:07+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158141_0_a8e6dba6.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158141_1_9e4091da.mp4"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158141_2_75e43fab.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158141"
+      },
+      {
+        "id": 158140,
+        "text": "🇵🇰\n| شهباز شریف، نخست‌وزیر پاکستان: خدا به ما بمب اتم داد تا دشمنان به ما نگاه چپ نکنند\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-24T04:47:24+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158140_0_a8e6dba6.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158140"
+      },
+      {
         "id": 158139,
         "text": "🔴\nمطهرنیا:\nاگر بیضه دارید محاصره رو بشکونید\n💢\n@Baga_News\n| Noll",
         "date": "2026-12-23T20:46:24+00:00",
@@ -14684,36 +14722,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158029"
-      },
-      {
-        "id": 158028,
-        "text": "ترور ابوصالح الحلفی از فرماندهان اطلاعاتی حشدالشعبی تایید شد\n💢\n@Baga_News | Король",
-        "date": "2026-12-21T17:31:39+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158028_0_9884c12c.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158028"
-      },
-      {
-        "id": 158027,
-        "text": "🇮🇶\n👀\n| منبع عراقی:  در حال حاضر، پهپادها در آسمان بغداد پرواز می‌کنند.\n💢\n@Baga_News | Король",
-        "date": "2026-12-21T17:19:02+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158027_0_9884c12c.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158027"
       }
     ],
     "maznet": [
@@ -16251,23 +16259,23 @@
       }
     ]
   },
-  "last_update": "2026-12-24T01:50:25.275716+00:00",
+  "last_update": "2026-12-24T05:16:36.625272+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 744,
-    "total_files": 744,
+    "total_media": 746,
+    "total_files": 746,
     "total_links": 277,
     "files_by_type": {
-      "image": 708,
-      "video": 28,
+      "image": 709,
+      "video": 29,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 744,
-    "existing_media_files": 743,
-    "total_size_mb": 271.81,
-    "last_calculation": "2026-12-24T01:50:25.280442+00:00"
+    "referenced_files": 746,
+    "existing_media_files": 745,
+    "total_size_mb": 273.2,
+    "last_calculation": "2026-12-24T05:16:36.631395+00:00"
   }
 }
