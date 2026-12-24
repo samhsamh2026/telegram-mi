@@ -16249,7 +16249,7 @@
       }
     ]
   },
-  "last_update": "2026-12-24T21:29:23.707591+00:00",
+  "last_update": "2026-12-24T22:37:20.367204+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
@@ -16266,6 +16266,6 @@
     "referenced_files": 745,
     "existing_media_files": 744,
     "total_size_mb": 252.47,
-    "last_calculation": "2026-12-24T21:29:23.713340+00:00"
+    "last_calculation": "2026-12-24T22:37:20.373954+00:00"
   }
 }
