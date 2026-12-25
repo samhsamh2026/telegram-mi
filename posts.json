@@ -12946,6 +12946,40 @@
     ],
     "bg_ae": [
       {
+        "id": 158207,
+        "text": "🔹\nهوا فضای سپاه پاسداران خیلی جدی اینو منتشر کرده و کریسمس رو تبریک گفته.\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-25T08:50:19+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158207_0_9627706d.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158207_1_7c93e8e9.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158207"
+      },
+      {
+        "id": 158206,
+        "text": "✅\nبالاترین کیفیت در ایران | کانفیگ شاپ\nسرعت  پشتبانی بالا\n🔥\n100\nگیگ ویژه فقط 250 تومان\nسرویس نامحدود 220 تومان\nسرویس VIP مولتی لوکیشن\n🌟\n🇩🇪\n🇹🇷\n🇧🇪\n🇫🇷\n🇫🇮\n🇬🇧\n🇦🇪\n🇺🇸\n🌟\nمناسب اینستاگرام ، یوتوب ، تیک تاک جمنای ، وب گردی ، تلگرام ، دانلود و آپلود های سنگین و.....\n🌟\nمناسب برای ترید ، گیمینگ ، کسب و کار حساس ، جمنای و....\n✅\nV2ray v2box Npv Streisand Happ sing box...\nاتصال سریع و آسان\nتحویل آنی اشتراک\n🌟\nمناسب برای تمامی دستگاه ها و اپراتورها\nمتصل دراینترنت ملی\n🇮🇷\nBOT Shop  :\n@onev2vpn_bot\nتجربه اتصالی پر سرعت با 1 ONE\n🍭\nبا کد تخفیف خریدتو کمتر حساب کن\n🎁\n:\nD254",
+        "date": "2026-12-25T08:40:28+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158206_0_9627706d.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158206"
+      },
+      {
         "id": 158205,
         "text": "👀\n🩸\n|مراد ویسی : اینترنت رو ۱۸ و ۱۹ دی ماه قطع میکنن ولی بیشتر نمیزارن قطعی ادامه پیدا کنه و بعد سالگرد وصل میکنن.\n💢\n@Baga_News\n| areZo",
         "date": "2026-12-25T08:03:17+00:00",
@@ -14678,44 +14712,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158103"
-      },
-      {
-        "id": 158102,
-        "text": "❗️\nقیمت امروز اقلام مورد نیاز خانواده ایرانی.\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-23T08:52:21+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158102_0_69e24f80.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_158102_1_48cecec1.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158102"
-      },
-      {
-        "id": 158101,
-        "text": "🔹\nمرتضی غرقی، خبرنگار سابق صداوسیما: این حرفای آیزنکوت یعنی اینکه قراره حملات جدیدی انجام بدن.\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-23T08:37:08+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158101_0_69e24f80.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_158101_1_f3c0c702.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158101"
       }
     ],
     "maznet": [
@@ -16253,23 +16249,23 @@
       }
     ]
   },
-  "last_update": "2026-12-25T08:17:23.406209+00:00",
+  "last_update": "2026-12-25T08:53:23.214238+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 746,
-    "total_files": 746,
+    "total_media": 745,
+    "total_files": 745,
     "total_links": 276,
     "files_by_type": {
-      "image": 710,
+      "image": 709,
       "video": 28,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 746,
-    "existing_media_files": 745,
-    "total_size_mb": 263.07,
-    "last_calculation": "2026-12-25T08:17:23.414493+00:00"
+    "referenced_files": 745,
+    "existing_media_files": 744,
+    "total_size_mb": 262.87,
+    "last_calculation": "2026-12-25T08:53:23.222853+00:00"
   }
 }
