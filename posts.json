@@ -12946,6 +12946,36 @@
     ],
     "bg_ae": [
       {
+        "id": 158336,
+        "text": "🍅\n💲\nگوجه فردایی\n🔵\nخـرید 490.000\n🔴\nفروش 500,000\n@Baga_Tweet",
+        "date": "2026-12-26T22:32:30+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158336_0_3a19089e.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158336"
+      },
+      {
+        "id": 158335,
+        "text": "پزشکیان :\nافتخار می‌کنم به مردمی که ۳۰۰ شب عاشقانه پای ایران ایستادن\n💢\n@Baga_News\n| Король",
+        "date": "2026-12-26T22:25:04+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158335_0_3a19089e.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158335"
+      },
+      {
         "id": 158334,
         "text": "♾️\nوی‌پی‌ان نامحدود لوسیا نت، فقط ۹ هزار تومن!\n🌴\nبا تست رایگان و ضمانت بازگشت\n🎁\nفرصت محدوده همین الان ازین تخفیف استفاه کن ←\n@LuciaNetBot",
         "date": "2026-12-26T21:30:44+00:00",
@@ -14660,40 +14690,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158219"
-      },
-      {
-        "id": 158218,
-        "text": "🔹\nبرگزاری کنسرت رپ در تجمعات شبانه مشهد:\n😐\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-25T12:32:05+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158218_0_9627706d.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_158218_1_8cc24bbb.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158218"
-      },
-      {
-        "id": 158217,
-        "text": "🇮🇷\n👀\n|\nمیرسلیم:گوجه گرونه؟ خب نخورید میمیرید؟\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-25T12:10:16+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158217_0_9627706d.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158217"
       }
     ],
     "maznet": [
@@ -16231,23 +16227,23 @@
       }
     ]
   },
-  "last_update": "2026-12-26T21:32:50.168597+00:00",
+  "last_update": "2026-12-26T23:32:40.506503+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 739,
-    "total_files": 739,
+    "total_media": 738,
+    "total_files": 738,
     "total_links": 277,
     "files_by_type": {
       "image": 700,
-      "video": 31,
+      "video": 30,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 739,
-    "existing_media_files": 738,
-    "total_size_mb": 300.41,
-    "last_calculation": "2026-12-26T21:32:50.177098+00:00"
+    "referenced_files": 738,
+    "existing_media_files": 737,
+    "total_size_mb": 297.76,
+    "last_calculation": "2026-12-26T23:32:40.513525+00:00"
   }
 }
