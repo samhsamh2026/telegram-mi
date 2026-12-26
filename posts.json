@@ -12946,6 +12946,21 @@
     ],
     "bg_ae": [
       {
+        "id": 158252,
+        "text": "🔹\nکانال 12 اسرائیل:\nتحقیقات قضایی درباره نتانیاهو به دلیل اتهام تلاش برای حمله به ایران در آستانه پایان دوره نخست‌وزیری‌اش آغاز شده است\n💢\n@Baga_News\n| areZo",
+        "date": "2026-12-26T04:57:52+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158252_0_d860f1a3.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158252"
+      },
+      {
         "id": 158251,
         "text": "💢\nشرکت کپلر از پایان رسمی صادرات نفت ایران خبر داد\n🔴\nتمام ذخایر نفتی برای فروش ایران در دریاها و اقیانوس ها به اتمام رسیده است\n💢\n@Baga_News\n| Noll",
         "date": "2026-12-25T21:17:15+00:00",
@@ -14677,25 +14692,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158146"
-      },
-      {
-        "id": 158145,
-        "text": "🇺🇸\nترامپ\n: «آن‌قدر کود خواهید داشت که ندانید با آن چه کنید»\n«از من خواهش خواهید کرد: لطفاً، دیگر کود لازم نداریم. خواهش می‌کنم، قربان. شما کود خواهید داشت.»\n💢\n@Baga_News\n| areZo",
-        "date": "2026-12-24T06:31:42+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158145_0_a8e6dba6.jpg"
-          },
-          {
-            "type": "video",
-            "file": "bg_ae_158145_1_55d98da5.mp4"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158145"
       }
     ],
     "maznet": [
@@ -16233,23 +16229,23 @@
       }
     ]
   },
-  "last_update": "2026-12-26T01:42:45.502031+00:00",
+  "last_update": "2026-12-26T04:59:32.576726+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 741,
-    "total_files": 741,
+    "total_media": 740,
+    "total_files": 740,
     "total_links": 276,
     "files_by_type": {
       "image": 696,
-      "video": 37,
+      "video": 36,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 741,
-    "existing_media_files": 740,
-    "total_size_mb": 307.33,
-    "last_calculation": "2026-12-26T01:42:45.510522+00:00"
+    "referenced_files": 740,
+    "existing_media_files": 739,
+    "total_size_mb": 302.53,
+    "last_calculation": "2026-12-26T04:59:32.581921+00:00"
   }
 }
