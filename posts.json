@@ -12946,6 +12946,25 @@
     ],
     "bg_ae": [
       {
+        "id": 158337,
+        "text": "مامان بابای ما هنوز تو مرحله آشنایین:\n@Baga_Tweet",
+        "date": "2026-12-27T00:15:09+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158337_0_3a19089e.jpg"
+          },
+          {
+            "type": "image",
+            "file": "bg_ae_158337_1_18489e88.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158337"
+      },
+      {
         "id": 158336,
         "text": "🍅\n💲\nگوجه فردایی\n🔵\nخـرید 490.000\n🔴\nفروش 500,000\n@Baga_Tweet",
         "date": "2026-12-26T22:32:30+00:00",
@@ -14675,21 +14694,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158220"
-      },
-      {
-        "id": 158219,
-        "text": "🇮🇷\n👀\n|\nقالیباف: ایران و چین می‌توانند با همکاری کشورهای منطقه نظم جدید جهانی را شکل دهند!\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-25T12:50:13+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158219_0_9627706d.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158219"
       }
     ],
     "maznet": [
@@ -16227,23 +16231,23 @@
       }
     ]
   },
-  "last_update": "2026-12-26T23:32:40.506503+00:00",
+  "last_update": "2026-12-27T02:52:04.129416+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
-    "total_media": 738,
-    "total_files": 738,
+    "total_media": 739,
+    "total_files": 739,
     "total_links": 277,
     "files_by_type": {
-      "image": 700,
+      "image": 701,
       "video": 30,
       "file": 3,
       "audio": 1,
       "document": 4
     },
-    "referenced_files": 738,
-    "existing_media_files": 737,
-    "total_size_mb": 297.76,
-    "last_calculation": "2026-12-26T23:32:40.513525+00:00"
+    "referenced_files": 739,
+    "existing_media_files": 738,
+    "total_size_mb": 297.84,
+    "last_calculation": "2026-12-27T02:52:04.136137+00:00"
   }
 }
