@@ -12946,6 +12946,59 @@
     ],
     "bg_ae": [
       {
+        "id": 158673,
+        "text": "🔴\nاولین فیلم از انفجار سنگین در بندرعباس که دیشب اتفاق افتاد\n💢\n@Baga_News\n| areZo",
+        "date": "2027-01-01T05:30:59+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158673_0_b978bfe8.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158673_1_8d8ce5ee.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158673"
+      },
+      {
+        "id": 158672,
+        "text": "🔻\n🇺🇸\nترامپ در پاسخ به پرسشی درباره احتمال ازسرگیری حملات به ایران: اگر قرار بود چنین کاری انجام دهم، به شما نمی‌گفتم؛ در حال حاضر هیچ اتفاق قریب‌الوقوعی در کار نیست، اما ایران رفتار نامناسبی داشته است.\n💢\n@Baga_News\n| areZo",
+        "date": "2027-01-01T05:02:22+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158672_0_b978bfe8.jpg"
+          },
+          {
+            "type": "video",
+            "file": "bg_ae_158672_1_2d3f2798.mp4"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158672"
+      },
+      {
+        "id": 158671,
+        "text": "🔹\nخبرگزاری بین المللی وابسته به سپاه:\nاحتمال دارد که امارات متحده عربی در این حمله شرکت داشته باشد،\nاگر این موضوع صحت داشته باشد،\nاین یک تشدید جدی محسوب می‌شود و سپاه به شدت واکنش نشان خواهد داد.\n💢\n@Baga_News\n| areZo",
+        "date": "2027-01-01T04:40:57+00:00",
+        "media": [
+          {
+            "type": "image",
+            "file": "bg_ae_158671_0_b978bfe8.jpg"
+          }
+        ],
+        "links": [],
+        "has_media": true,
+        "has_links": false,
+        "source": "https://t.me/bg_ae/158671"
+      },
+      {
         "id": 158670,
         "text": "🔴\nسنتکام حمله امشبو رسما تکذیب کرد\n‼️\n💢\n@Baga_News\n| Noll",
         "date": "2027-01-01T00:19:56+00:00",
@@ -14581,65 +14634,6 @@
         "has_media": true,
         "has_links": false,
         "source": "https://t.me/bg_ae/158548"
-      },
-      {
-        "id": 158546,
-        "text": "⭕️\nاگه فکر میکنی میتونی تریدر موفقی بشی ولی سرمایه اولیه نداری\nصرافی ورسلند 50 تتر سرمایه اولیه میده تا بتونی شانستو امتحان کنی\nhttps://panel.versland.io/register?refCode=4766342",
-        "date": "2026-12-30T14:05:12+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158546_0_abf50b13.jpg"
-          }
-        ],
-        "links": [
-          {
-            "url": "https://panel.versland.io/register?refCode=4766342",
-            "type": "external",
-            "display_text": "https://panel.versland.io/register?refCode=4766342"
-          }
-        ],
-        "has_media": true,
-        "has_links": true,
-        "source": "https://t.me/bg_ae/158546"
-      },
-      {
-        "id": 158544,
-        "text": "⭕️\nتو تهران یه نفر اسم چندتا از خیابون‌های تهران رو به یاد جاویدنامان دی ماه به \"روبینا امینیان\" و \"حمید مهدوی\" که در ۱۸ و ۱۹ دی جونشون رو از دست دادن تغییر داده.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-30T13:50:24+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158544_0_abf50b13.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_158544_1_9b0911ff.jpg"
-          },
-          {
-            "type": "image",
-            "file": "bg_ae_158544_2_4ff93e0d.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158544"
-      },
-      {
-        "id": 158543,
-        "text": "🇺🇸\n👀\n|\nترامپ: گرینلند متعلق به ماست.\n💢\n@Baga_News\n| Король",
-        "date": "2026-12-30T13:32:04+00:00",
-        "media": [
-          {
-            "type": "image",
-            "file": "bg_ae_158543_0_abf50b13.jpg"
-          }
-        ],
-        "links": [],
-        "has_media": true,
-        "has_links": false,
-        "source": "https://t.me/bg_ae/158543"
       }
     ],
     "maznet": [
@@ -16177,23 +16171,23 @@
       }
     ]
   },
-  "last_update": "2027-01-01T01:36:16.089168+00:00",
+  "last_update": "2027-01-01T05:49:03.691485+00:00",
   "last_cleanup": "2026-05-09T12:42:52.832634",
   "statistics": {
     "total_posts": 1118,
     "total_media": 721,
     "total_files": 721,
-    "total_links": 280,
+    "total_links": 279,
     "files_by_type": {
-      "image": 696,
-      "video": 17,
+      "image": 694,
+      "video": 19,
       "file": 3,
       "audio": 1,
       "document": 4
     },
     "referenced_files": 721,
     "existing_media_files": 720,
-    "total_size_mb": 241.02,
-    "last_calculation": "2027-01-01T01:36:16.095179+00:00"
+    "total_size_mb": 248.64,
+    "last_calculation": "2027-01-01T05:49:03.696956+00:00"
   }
 }
